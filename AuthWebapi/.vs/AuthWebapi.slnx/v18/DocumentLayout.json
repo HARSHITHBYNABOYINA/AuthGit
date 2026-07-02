@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\migrations\\20260630141433_intially.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:migrations\\20260630141433_intially.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\migrations\\20260630140701_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:migrations\\20260630140701_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\authwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:authwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\authwebapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE34D580-D795-0FB1-EFD1-8C740B4C5DFB}|AuthWebapi.csproj|solutionrelative:model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260630141433_intially.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Migrations\\20260630141433_intially.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260630141433_intially.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Migrations\\20260630141433_intially.cs",
+              "RelativeToolTip": "Migrations\\20260630141433_intially.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T14:14:33.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwFMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:26:03.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T06:58:01.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T14:20:57.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:00:11.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260630140701_intial.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Migrations\\20260630140701_intial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260630140701_intial.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Migrations\\20260630140701_intial.cs",
+              "RelativeToolTip": "Migrations\\20260630140701_intial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T14:07:01.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthWebapi.csproj",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\AuthWebapi.csproj",
+              "RelativeDocumentMoniker": "AuthWebapi.csproj",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\AuthWebapi.csproj",
+              "RelativeToolTip": "AuthWebapi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-30T07:04:58.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T06:57:24.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:23:08.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T11:23:55.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Model\\User.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\AuthWebapi\\Model\\User.cs",
+              "RelativeToolTip": "Model\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA8wBEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T06:54:47.575Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
